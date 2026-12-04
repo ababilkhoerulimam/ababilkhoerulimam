@@ -1,39 +1,39 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./card-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./card-light.svg">
-    <img alt="Ababil Khoerul Imam - GitHub Profile" src="./card-dark.svg" width="100%">
-  </picture>
-</div>
+<img src="./assets/profile-bento.svg" width="100%" alt="Ababil Khoerul Imam, Applied Data Science and ML Engineering. 3rd Place National at MCF ITB 2026. Featured projects: Pindar Risk Atlas (38 provinces), Lending Club, and Ouroboros AI.">
 
-<br>
+## Selected Work
 
-### 🏆 Competition Highlights & Benchmarks
+- **[Pindar Risk Atlas](https://github.com/ababilkhoerulimam/pindar-risk-atlas)** combines OJK and BPS data to map overdue online lending across 38 Indonesian provinces.
+- **[Lending Club](https://github.com/ababilkhoerulimam/lending-loan-club)** pairs a temporally validated, calibrated credit risk model with a FastAPI scoring service.
+- **[Ouroboros AI](https://github.com/ababilkhoerulimam/ouroboros-ai)** turns raw business data into an executed notebook, a clean dataset, and a report whose figures can be traced to the underlying analysis.
 
-| Competition / Benchmark | Problem Domain | Architecture / Method | Metric / Result | Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **MCF ITB 2026** | Insurance Claim Forecasting | Hierarchical Tri-Model Ensemble (Prophet + LightGBM + Seasonal Naive) with Inverse MAPE Blending & Progressive Horizon Weighting | **3rd Place National** (4.79% CV MAPE) | [`insurance-claim-forecasting-mcfitb26`](https://github.com/ababilkhoerulimam/insurance-claim-forecasting-mcfitb26) |
-| **Holomine (Task 1)** | Medical Mammography Triage | 7-Model Heterogeneous Ensemble (Swin, ConvNeXt, ResNet) + GeM & 8-pass TTA | **0.75000 Kaggle Public LB** | [`breast-cancer-classification`](https://github.com/ababilkhoerulimam/breast-cancer-classification) |
-| **Holomine (Task 2)** | Real Estate Price Regression (NLP) | Regex Feature Distillation, TF-IDF Ridge Anchors, Tri-Model Simplex Blending & L1 Calibration | **$333,754 OOF MAE** | [`property-price-prediction-from-sales`](https://github.com/ababilkhoerulimam/property-price-prediction-from-sales) |
-| **Holomine (Task 3)** | High-Res Satellite Semantic Segmentation | 4-Family Heterogeneous Ensemble (SE-ResNeXt, EfficientNet, DeepLabV3+, MAnet) + Nelder-Mead Logit Blend & Boundary Zeroing | **Rank 2 Kaggle Leaderboard** (0.68965 Private LB) | [`paddy-field-segmentation-final`](https://github.com/ababilkhoerulimam/paddy-field-segmentation-final) |
-| **Kaggle s6e9** | EV Adoption Prediction | 46 Leakage-Safe Features, 5-Fold Stratified CV, Multi-Model Stacking | **0.94198 ROC-AUC** | [`predicting-electric-vehicle-purchases`](https://github.com/ababilkhoerulimam/predicting-electric-vehicle-purchases) |
-| **Nexus 2026** | Multi-Class Flood Segmentation | Swin-Tiny Mask2Former across 10 classes, Lovasz-Softmax compound loss | High-Precision Segmentation | [`flood-segmentation-mask2former-nexus2026`](https://github.com/ababilkhoerulimam/flood-segmentation-mask2former-nexus2026) |
-| **Gayatama Benchmark** | Industrial Waste Classification (10 Classes) | 6-Model Heterogeneous Ensemble (ConvNeXt, Swin, ResNet), Calibrated Soft-Voting & HITL Routing | **97.69% Top-1 Acc** (0.9768 Macro F1) | [`gayatama-waste-clasification`](https://github.com/ababilkhoerulimam/gayatama-waste-clasification) |
-| **Satria Data 2026 (BDC)** | Waste Material Classification | 4-Model Ensemble (ConvNeXt V2, DINOv2, EVA-02, SigLIP) + Nelder-Mead OOF | Top-Tier Classification | [`multimodel-waste-classification-satriadata2026`](https://github.com/ababilkhoerulimam/multimodel-waste-classification-satriadata2026) |
-| **SSDS UNS 2026** | Bengawan Solo River Hydro | Spatio-Temporal Water Level (TMA) Forecasting via HydroRIVERS & NNLS Stacking | Minimized Multi-Station RMSE | [`st-hydro-bengawansolo-ssfuns2026`](https://github.com/ababilkhoerulimam/st-hydro-bengawansolo-ssfuns2026) |
+## Private Projects
 
+- **Horus Graph** maps relationships between news topics over time.
+- **Meta Corrosion** is an offline web app that estimates CO₂ corrosion rates and remaining pipe life.
+- **FinTalk** is a personal finance app with conversational Indonesian transaction entry and a searchable transaction history.
 
-### 🚀 Production & Business Analytics
+<details>
+<summary>More Projects</summary>
 
-- **[SKU Variant & Cannibalization Analysis](https://github.com/ababilkhoerulimam/sku-variant-analysis)**: End-to-end Pareto analysis, duplicate reconciliation, sensitivity modeling, and Herfindahl-Hirschman Index (HHI) variant de-concentration.
-- **[Credit Default Risk Engine](https://github.com/ababilkhoerulimam/credit-risk-prediction)**: Production-ready credit risk scoring combining leverage engineering, GBDT, and PyTorch MLP architectures.
-- **[Lending Club Risk Analysis](https://github.com/ababilkhoerulimam/lending-loan-club)**: Credit risk underwriting analysis with deep EDA, data cleaning, and justified feature selection for MCF ITB 2026.
+### Competitions
 
+- **[MCF ITB 2026](https://github.com/ababilkhoerulimam/insurance-claim-forecasting-mcfitb26)** placed 3rd nationally with an insurance claims forecasting ensemble that achieved 4.79% CV MAPE.
+- **[Holomine mammography triage](https://github.com/ababilkhoerulimam/breast-cancer-classification)** reached 0.75000 on the Kaggle public leaderboard.
+- **[Holomine property price regression](https://github.com/ababilkhoerulimam/property-price-prediction-from-sales)** predicted listing prices from descriptions and reached $333,754 OOF MAE.
+- **[Holomine paddy field segmentation](https://github.com/ababilkhoerulimam/paddy-field-segmentation-final)** delineated rice paddies in satellite imagery and reached 0.68965 on the private leaderboard.
+- **[Kaggle EV adoption prediction](https://github.com/ababilkhoerulimam/predicting-electric-vehicle-purchases)** reached 0.94198 ROC-AUC.
+- **[Nexus flood segmentation](https://github.com/ababilkhoerulimam/flood-segmentation-mask2former-nexus2026)** combined Mask2Former and a Swin backbone for 10-class scene parsing.
+- **[Gayatama waste classification](https://github.com/ababilkhoerulimam/gayatama-waste-clasification)** benchmarked model families and routed uncertain predictions to human review.
+- **[Satria Data waste classification](https://github.com/ababilkhoerulimam/multimodel-waste-classification-satriadata2026)** audited mislabeled images and evaluated an out-of-fold ensemble.
+- **[SSDS UNS river forecasting](https://github.com/ababilkhoerulimam/st-hydro-bengawansolo-ssfuns2026)** forecast water levels and discharge at 30 stations in the Bengawan Solo watershed.
 
-<div align="center">
+### Analytics and Tools
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ababil-khoerul-imam/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ababilkhoerulimam@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ababilkhoerulimam)
+- **[SKU Variant Analysis](https://github.com/ababilkhoerulimam/sku-variant-analysis)** reconciled sales records and ranked product variants for standalone listing tests.
+- **[Credit Risk Prediction](https://github.com/ababilkhoerulimam/credit-risk-prediction)** compared tree-based classifiers and a PyTorch model for loan default prediction.
 
-</div>
+</details>
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ababil-khoerul-imam/) · [Email](mailto:ababilkhoerulimam@gmail.com)
